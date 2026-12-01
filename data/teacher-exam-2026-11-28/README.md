@@ -27,7 +27,7 @@ Primary (double track): Arabic, French, mathematics, sciences, education science
 |---|---|
 | `questions.jsonl` | one corrected question per line |
 | `questions.csv` | same rows (UTF-8 with BOM, options joined with ` \| `) |
-| `papers.csv` | one row per paper: questions on the paper, corrected, not corrected, video, PDF |
+| `papers.csv`, `papers.jsonl` | one row per paper: questions on the paper, corrected, not corrected, video, PDF |
 
 ## Columns (`questions`)
 
