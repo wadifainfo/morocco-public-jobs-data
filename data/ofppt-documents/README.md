@@ -1,6 +1,8 @@
 # OFPPT course documents catalogue (Morocco vocational training)
 
-A catalogue of **739 course documents** used in Morocco's public vocational-training system (OFPPT): 548 courses, 152 end-of-module exams (EFM), 25 exercise sets and 14 practical-work sheets, across 25 tracks (networks and IT, business management, administrative assistant, electricity, and more).
+A catalogue of **1,314 course documents and exams** used in Morocco's public vocational-training system (OFPPT): 863 courses, 409 exams (end-of-module EFM and national end-of-training EFF / passage exams, including old TSGE, TCE, TDI and TMSIR sessions and Assistant administratif, Gestion des entreprises and Développement digital 2025), 28 exercise sets and 14 practical-work sheets, across 25 tracks.
+
+Updated 3 December 2026: +575 documents, including 134 national exams.
 
 Each row gives the title, module, type, track and a link to the document page on Wadifa Info, where it can be previewed and downloaded as PDF.
 
