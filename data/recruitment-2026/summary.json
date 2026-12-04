@@ -1,0 +1,230 @@
+{
+ "title": "Public-sector recruitment in Morocco, 2026 (1 January - 30 November)",
+ "source": "Wadifa Info (wadifa-info.com), recruitment notices indexed from emploi-public.ma and employer sites",
+ "license": "CC BY 4.0",
+ "period": [
+  "2026-01-01",
+  "2026-11-30"
+ ],
+ "notices": 3132,
+ "posts": 61270,
+ "employers": 480,
+ "top4_share_pct": 56.7,
+ "top_employers": [
+  [
+   "Ministère de l’Education Nationale, du Préscolaire, de la Formation professionnelle et de la Qualification - Département de l’Education nationale",
+   19712
+  ],
+  [
+   "Ministère de l’intérieur -Direction Générale de la Sûreté Nationale-",
+   8427
+  ],
+  [
+   "Ministère de la Santé et de la Protection sociale",
+   4236
+  ],
+  [
+   "Délégation générale à l'administration pénitentiaire et à la réinsertion",
+   2383
+  ],
+  [
+   "Administration de la défense nationale - Gendarmerie Royale",
+   1500
+  ],
+  [
+   "Ministère de l’intérieur",
+   1168
+  ],
+  [
+   "Ministère de l’intérieur -Direction Générale de la Protection Civile-",
+   1147
+  ],
+  [
+   "Université Hassan II - Casablanca",
+   1082
+  ],
+  [
+   "Atlas On Line /groupe RAM",
+   1040
+  ],
+  [
+   "Université Ibn Zohr - Agadir",
+   1024
+  ],
+  [
+   "Université Mohammed V",
+   999
+  ],
+  [
+   "Office National des chemins de fer",
+   983
+  ],
+  [
+   "Ministère de l’Économie et des Finances",
+   893
+  ],
+  [
+   "Ministère de la justice",
+   786
+  ],
+  [
+   "Atlas Multiservices",
+   736
+  ]
+ ],
+ "posts_by_month": [
+  [
+   "2026-01",
+   3732,
+   147
+  ],
+  [
+   "2026-02",
+   3303,
+   294
+  ],
+  [
+   "2026-03",
+   2829,
+   234
+  ],
+  [
+   "2026-04",
+   4262,
+   257
+  ],
+  [
+   "2026-05",
+   4363,
+   208
+  ],
+  [
+   "2026-06",
+   580,
+   89
+  ],
+  [
+   "2026-07",
+   2184,
+   284
+  ],
+  [
+   "2026-08",
+   1480,
+   226
+  ],
+  [
+   "2026-09",
+   11078,
+   468
+  ],
+  [
+   "2026-10",
+   1836,
+   365
+  ],
+  [
+   "2026-11",
+   25623,
+   560
+  ]
+ ],
+ "posts_by_diploma_accepted": [
+  [
+   "Licence",
+   23714
+  ],
+  [
+   "Non précisé",
+   8676
+  ],
+  [
+   "Baccalauréat",
+   7390
+  ],
+  [
+   "Diplôme de Technicien Spécialisé",
+   4552
+  ],
+  [
+   "Diplôme Universitaire de Technologie",
+   4352
+  ],
+  [
+   "Brevet du Technicien Supérieur",
+   4352
+  ],
+  [
+   "Diplôme d'État de premier cycle en études paramédicales",
+   3288
+  ],
+  [
+   "Diplôme de Technicien",
+   3021
+  ],
+  [
+   "Deux semestres",
+   2800
+  ],
+  [
+   "Master",
+   2525
+  ],
+  [
+   "Diplôme d Ingénieur d État",
+   2069
+  ],
+  [
+   "Qualification Professionnelle",
+   1553
+  ],
+  [
+   "Doctorat en Médecine Générale",
+   1547
+  ],
+  [
+   "Doctorat",
+   783
+  ],
+  [
+   "Diplôme d 'Etudes Universitaires",
+   594
+  ]
+ ],
+ "posts_by_scope": [
+  [
+   "national",
+   44705
+  ],
+  [
+   "region",
+   5070
+  ],
+  [
+   "city",
+   5037
+  ],
+  [
+   "unknown",
+   4771
+  ],
+  [
+   "province",
+   1687
+  ]
+ ],
+ "posts_by_recruitment_type": [
+  [
+   "Recrutement régulier",
+   57020
+  ],
+  [
+   "Recrutement sous contrat",
+   4249
+  ],
+  [
+   "?",
+   1
+  ]
+ ]
+}

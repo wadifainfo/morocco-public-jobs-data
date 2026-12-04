@@ -36,6 +36,8 @@ For a thesis or a research project, start with the [data catalogue](https://www.
 
 ## Analysis built on this data
 
+- [Public-sector recruitment in Morocco 2026, Jan-Nov: 3,132 notices, 61,270 posts](https://www.wadifa-info.com/Content/rapports/recrutement-public-2026/) (data: `data/recruitment-2026`)
+- Teacher oral-exam practice questions in Darija (data: `data/teacher-oral-questions`)
 - [Net pay by grade under the 2027 finance bill (bill, not law)](https://www.wadifa-info.com/fr/augmentation-salaire-2027-par-grade)
 - [2027 income-tax simulator](https://www.wadifa-info.com/fr/simulateur-ir-2027-maroc)
 - [Time from notice to results, by employer](https://www.wadifa-info.com/fr/delai-resultats-concours-maroc)
