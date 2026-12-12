@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-12",
+ "papers": 6611,
+ "corrected": 2764,
+ "first_year": 1987,
+ "by_year": [
+  [
+   1987,
+   1,
+   0
+  ],
+  [
+   1988,
+   2,
+   0
+  ],
+  [
+   1989,
+   1,
+   0
+  ],
+  [
+   1990,
+   1,
+   0
+  ],
+  [
+   1991,
+   1,
+   0
+  ],
+  [
+   1992,
+   1,
+   0
+  ],
+  [
+   1993,
+   1,
+   0
+  ],
+  [
+   1994,
+   1,
+   0
+  ],
+  [
+   1995,
+   1,
+   0
+  ],
+  [
+   1996,
+   3,
+   0
+  ],
+  [
+   1997,
+   1,
+   0
+  ],
+  [
+   1998,
+   3,
+   1
+  ],
+  [
+   1999,
+   4,
+   1
+  ],
+  [
+   2000,
+   17,
+   10
+  ],
+  [
+   2001,
+   17,
+   13
+  ],
+  [
+   2002,
+   18,
+   14
+  ],
+  [
+   2003,
+   55,
+   45
+  ],
+  [
+   2004,
+   47,
+   33
+  ],
+  [
+   2005,
+   87,
+   54
+  ],
+  [
+   2006,
+   100,
+   31
+  ],
+  [
+   2007,
+   115,
+   69
+  ],
+  [
+   2008,
+   94,
+   46
+  ],
+  [
+   2009,
+   154,
+   54
+  ],
+  [
+   2010,
+   169,
+   65
+  ],
+  [
+   2011,
+   168,
+   59
+  ],
+  [
+   2012,
+   230,
+   63
+  ],
+  [
+   2013,
+   270,
+   72
+  ],
+  [
+   2014,
+   377,
+   98
+  ],
+  [
+   2015,
+   375,
+   117
+  ],
+  [
+   2016,
+   395,
+   105
+  ],
+  [
+   2017,
+   429,
+   123
+  ],
+  [
+   2018,
+   502,
+   119
+  ],
+  [
+   2019,
+   388,
+   119
+  ],
+  [
+   2020,
+   281,
+   135
+  ],
+  [
+   2021,
+   272,
+   137
+  ],
+  [
+   2022,
+   385,
+   164
+  ],
+  [
+   2023,
+   442,
+   210
+  ],
+  [
+   2024,
+   383,
+   274
+  ],
+  [
+   2025,
+   257,
+   199
+  ],
+  [
+   2026,
+   247,
+   184
+  ]
+ ],
+ "employer_groups": [
+  [
+   "Universités et grandes écoles (accès master, écoles, facultés)",
+   "الجامعات والمدارس العليا (الماستر، المدارس، الكليات)",
+   2085,
+   663
+  ],
+  [
+   "Éducation nationale (enseignants, CRMEF, AREF, examens)",
+   "التربية الوطنية (التعليم، المراكز الجهوية، الأكاديميات)",
+   1782,
+   539
+  ],
+  [
+   "Santé",
+   "الصحة",
+   421,
+   165
+  ],
+  [
+   "Établissements et offices publics (ONEE, CNSS, ONCF, HCP…)",
+   "المؤسسات والمكاتب العمومية",
+   403,
+   214
+  ],
+  [
+   "Concours National Commun (CPGE)",
+   "المباراة الوطنية المشتركة (الأقسام التحضيرية)",
+   395,
+   316
+  ],
+  [
+   "Intérieur et collectivités territoriales",
+   "الداخلية والجماعات الترابية",
+   355,
+   151
+  ],
+  [
+   "Autres employeurs",
+   "مشغلون آخرون",
+   324,
+   185
+  ],
+  [
+   "Agriculture et pêche",
+   "الفلاحة والصيد البحري",
+   265,
+   147
+  ],
+  [
+   "Justice",
+   "العدل",
+   164,
+   128
+  ],
+  [
+   "Économie et Finances",
+   "الاقتصاد والمالية",
+   143,
+   84
+  ],
+  [
+   "Équipement, transport et eau",
+   "التجهيز والنقل والماء",
+   87,
+   42
+  ],
+  [
+   "Habous et Affaires islamiques",
+   "الأوقاف والشؤون الإسلامية",
+   82,
+   58
+  ],
+  [
+   "Sécurité (DGSN, Gendarmerie, prisons, FAR, Protection civile)",
+   "الأمن (الأمن الوطني، الدرك، السجون، القوات المسلحة، الوقاية المدنية)",
+   65,
+   58
+  ],
+  [
+   "Employeur non précisé",
+   "المشغل غير محدد",
+   40,
+   14
+  ]
+ ],
+ "topics": {
+  "base": 2764,
+  "topics": [
+   {
+    "key": "constitution",
+    "label_fr": "Constitution",
+    "label_ar": "الدستور",
+    "papers": 485,
+    "share": 17.5
+   },
+   {
+    "key": "numerique",
+    "label_fr": "Numérique, digitalisation",
+    "label_ar": "الرقمنة",
+    "papers": 312,
+    "share": 11.3
+   },
+   {
+    "key": "protection_sociale",
+    "label_fr": "Protection sociale",
+    "label_ar": "الحماية الاجتماعية",
+    "papers": 230,
+    "share": 8.3
+   },
+   {
+    "key": "collectivites",
+    "label_fr": "Collectivités territoriales",
+    "label_ar": "الجماعات الترابية",
+    "papers": 227,
+    "share": 8.2
+   },
+   {
+    "key": "didactique",
+    "label_fr": "Didactique",
+    "label_ar": "الديداكتيك",
+    "papers": 223,
+    "share": 8.1
+   },
+   {
+    "key": "statistique",
+    "label_fr": "Statistiques",
+    "label_ar": "الإحصاء",
+    "papers": 212,
+    "share": 7.7
+   },
+   {
+    "key": "marches",
+    "label_fr": "Marchés publics",
+    "label_ar": "الصفقات العمومية",
+    "papers": 185,
+    "share": 6.7
+   },
+   {
+    "key": "nmd",
+    "label_fr": "Nouveau modèle de développement",
+    "label_ar": "النموذج التنموي الجديد",
+    "papers": 149,
+    "share": 5.4
+   },
+   {
+    "key": "regionalisation",
+    "label_fr": "Régionalisation avancée",
+    "label_ar": "الجهوية المتقدمة",
+    "papers": 140,
+    "share": 5.1
+   },
+   {
+    "key": "finances",
+    "label_fr": "Finances publiques",
+    "label_ar": "المالية العمومية",
+    "papers": 130,
+    "share": 4.7
+   },
+   {
+    "key": "statut",
+    "label_fr": "Fonction publique (statut, carrière)",
+    "label_ar": "الوظيفة العمومية",
+    "papers": 100,
+    "share": 3.6
+   },
+   {
+    "key": "sciences_edu",
+    "label_fr": "Sciences de l'éducation",
+    "label_ar": "علوم التربية",
+    "papers": 86,
+    "share": 3.1
+   },
+   {
+    "key": "droits_homme",
+    "label_fr": "Droits de l'homme",
+    "label_ar": "حقوق الإنسان",
+    "papers": 75,
+    "share": 2.7
+   },
+   {
+    "key": "droit_admin",
+    "label_fr": "Droit administratif",
+    "label_ar": "القانون الإداري",
+    "papers": 28,
+    "share": 1.0
+   }
+  ]
+ },
+ "license": "CC BY 4.0",
+ "source": "Wadifa Info, https://www.wadifa-info.com"
+}
