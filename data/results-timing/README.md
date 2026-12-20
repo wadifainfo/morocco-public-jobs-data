@@ -2,12 +2,26 @@
 
 How long does a candidate to a Moroccan civil-service recruitment exam (concours) wait for the next list? No official figure exists. Wadifa Info records the publication date of every list attached to a recruitment notice (shortlist for the written exam, shortlist for the oral, final results, waiting list) and measures the delay in calendar days after the application deadline.
 
-- **Files:** `results_timing_by_stage.csv`, `results_timing_by_employer.csv` (UTF-8 with BOM)
-- **Rows:** 4 stages (2,604 lists); 59 employers with enough lists. Each employer row links that employer's concours page on Wadifa Info.
-- **Observation window:** lists observed from 31 July 2026 (notices with a deadline from August 2026) to 30 October 2026.
+- **Files:** `results_timing_by_concours.csv` (new 20 Dec 2026), `results_timing_by_stage.csv`, `results_timing_by_employer.csv` (UTF-8 with BOM)
+- **Rows:** 3,137 competitions, one row each, with the date each list was first detected and the delay in days; 4 stages (7,237 lists, refreshed 20 Dec 2026); 59 employers with enough lists (snapshot 25 Nov 2026). Each row links the page on Wadifa Info.
+- **Observation window:** lists observed from 31 July 2026 for notices with an application deadline from 1 August to 17 December 2026; data to 20 December 2026.
 - **No personal data:** publication dates only. No candidate names.
 - **Licence:** CC BY 4.0. Credit as "Source : Wadifa Info" with the `url` of each row you reuse.
 - **Source:** notices and lists on emploi-public.ma, collected by Wadifa Info. Live tables and method: [Délai des résultats des concours](https://www.wadifa-info.com/fr/delai-resultats-concours-maroc) · [متى تظهر نتائج المباريات](https://www.wadifa-info.com/%D9%85%D8%AA%D9%89-%D8%AA%D8%B8%D9%87%D8%B1-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA). Notices are also in the free [JSON API](https://www.wadifa-info.com/en/api).
+
+## Columns: `results_timing_by_concours.csv`
+| Column | Meaning |
+|---|---|
+| `offer_id` | Competition id on Wadifa Info |
+| `employer_fr`, `employer_ar`, `grade_fr`, `grade_ar` | Recruiting administration and grade |
+| `posts` | Number of posts |
+| `published`, `deadline`, `exam_date` | Notice publication date, application deadline, announced exam date (YYYY-MM-DD) |
+| `page_fr`, `page_ar` | The competition's page on Wadifa Info (lists, results, past papers) |
+| `official_notice` | The notice on emploi-public.ma (the reference) |
+| `written_shortlist_date`, `_days` | Date the written-exam shortlist was first detected, and days after the deadline |
+| `oral_shortlist_*`, `final_results_*`, `waiting_list_*` | Same for the oral shortlist, final results and waiting list |
+
+Empty = that list was not published (or not yet detected) by 20 December 2026.
 
 ## Columns: `results_timing_by_stage.csv`
 | Column | Meaning |
