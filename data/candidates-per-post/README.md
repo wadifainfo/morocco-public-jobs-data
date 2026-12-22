@@ -37,3 +37,11 @@ How hard is it to get a civil-service job in Morocco? No official applicant stat
 | `notice_published` | Notice publication date |
 | `page_fr`, `page_ar` | The competition on Wadifa Info |
 | `official_list` | The list on emploi-public.ma (the reference) |
+
+## Written to oral: `recruitment_funnel_by_concours.csv` (added 22 December 2026)
+For 67 of the 134 competitions, the oral call-up list (*liste des candidats convoqués à l'oral*) on emploi-public.ma could be counted the same way. Across them, 93,253 candidates were called to the written exam and **14,270 to the oral**, for 3,991 posts.
+
+- Median **2.8 candidates called to the oral per post** (half between 2.0 and 4.1).
+- Median **15.0 % of written-exam candidates reach the oral**, about 1 in 7 (half between 9.0 % and 26.0 %).
+
+Left out: scanned or unreadable oral lists, oral lists with fewer names than posts (partial lists) and oral lists as long as the written list (no written filter). Columns: `called_written`, `called_oral`, `oral_per_post` (= `called_oral / posts`), `written_to_oral_pct` (= `100 × called_oral / called_written`), plus the identifiers above. Final lists are not summarised: many mix the main list and the waiting list, or are scanned.
