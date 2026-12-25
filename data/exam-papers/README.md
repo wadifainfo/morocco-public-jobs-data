@@ -1,11 +1,11 @@
 # Index of Moroccan public-sector exam papers
 
-An index of **18,066 past Moroccan exam papers**, refreshed on 23 December 2026. **6,686 are public recruitment, entrance and professional exams** (مباريات / concours, 1987–2026) and **4,829 of these have a worked correction**; the rest are 9,871 school exams and 1,509 OFPPT vocational exams (full correction texts: [Hugging Face](https://huggingface.co/datasets/wadifainfo/morocco-public-exam-corrections)). Each row points to the paper's page (Arabic and French), where the PDF can be viewed.
+An index of **21,146 past Moroccan exam papers**, refreshed on 25 December 2026. **6,727 are public recruitment, entrance and professional exams** (مباريات / concours, 1987–2026) and **5,357 of these have a worked correction**; the rest are 12,850 school exams and 1,569 OFPPT vocational exams (full correction texts: [Hugging Face](https://huggingface.co/datasets/wadifainfo/morocco-public-exam-corrections)). Each row points to the paper's page (Arabic and French), where the PDF can be viewed.
 
 | Column | Meaning |
 |---|---|
 | `id` | Paper id on Wadifa Info |
-| `exam_type` | `concours` = public recruitment, entrance or professional exam (6,686 papers, 4,829 corrected); `school` = baccalaureate, lower-secondary and primary exams (9,871); `ofppt` = vocational-training exams (1,509). Assigned by title keywords |
+| `exam_type` | `concours` = public recruitment, entrance or professional exam (6,727 papers, 5,357 corrected); `school` = baccalaureate, lower-secondary and primary exams (12,850); `ofppt` = vocational-training exams (1,569). Assigned by title keywords |
 | `title_ar`, `title_fr` | Title |
 | `employer_ar`, `employer_fr` | Ministry or body that set the exam (empty when unknown) |
 | `grade_fr`, `specialty_fr` | Grade and specialty when known |

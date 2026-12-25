@@ -1,0 +1,62 @@
+﻿subject_fr,stream_fr,topic_ar,topic_fr,exams_with_topic,exams,share_pct
+Mathématiques,Sciences expérimentales,الأعداد العقدية,Nombres complexes,18,18,100.0
+Mathématiques,Sciences expérimentales,المتتاليات العددية,Suites numériques,18,18,100.0
+Mathématiques,Sciences expérimentales,دراسة الدوال (اللوغاريتمية والأسية),"Étude de fonctions (ln, exponentielle)",18,18,100.0
+Mathématiques,Sciences expérimentales,حساب التكامل,Calcul intégral,17,18,94.4
+Mathématiques,Sciences expérimentales,الاحتمالات,Probabilités,15,18,83.3
+Mathématiques,Sciences expérimentales,الهندسة في الفضاء,Géométrie dans l'espace,15,18,83.3
+Mathématiques,Sciences mathématiques,الأعداد العقدية,Nombres complexes,16,16,100.0
+Mathématiques,Sciences mathématiques,دراسة الدوال (اللوغاريتمية والأسية),"Étude de fonctions (ln, exponentielle)",16,16,100.0
+Mathématiques,Sciences mathématiques,المتتاليات العددية,Suites numériques,15,16,93.8
+Mathématiques,Sciences mathématiques,الحسابيات في Z,Arithmétique dans Z,15,16,93.8
+Mathématiques,Sciences mathématiques,البنيات الجبرية,Structures algébriques,14,16,87.5
+Mathématiques,Sciences mathématiques,الاحتمالات,Probabilités,2,16,12.5
+Physique-chimie,SVT,المكثف وثنائي القطب RC,Condensateur et dipôle RC,19,19,100.0
+Physique-chimie,SVT,الوشيعة ودارات RL وLC وRLC,"Bobine et circuits RL, LC, RLC",19,19,100.0
+Physique-chimie,SVT,الأحماض والقواعد وpH والمعايرة,"Acides, bases, pH et dosage",19,19,100.0
+Physique-chimie,SVT,الموجات والحيود,Ondes et diffraction,12,19,63.2
+Physique-chimie,SVT,التحولات النووية والنشاط الإشعاعي,"Transformations nucléaires, radioactivité",11,19,57.9
+Physique-chimie,SVT,التذبذبات الميكانيكية (نواس، نابض),"Oscillations mécaniques (pendule, ressort)",8,19,42.1
+Physique-chimie,SVT,العمود الكهربائي,Pile électrique,5,19,26.3
+Physique-chimie,SVT,الأسترة والحلمأة,"Esters : estérification, hydrolyse",4,19,21.1
+Physique-chimie,Sciences mathématiques,المكثف وثنائي القطب RC,Condensateur et dipôle RC,17,17,100.0
+Physique-chimie,Sciences mathématiques,الأحماض والقواعد وpH والمعايرة,"Acides, bases, pH et dosage",17,17,100.0
+Physique-chimie,Sciences mathématiques,الوشيعة ودارات RL وLC وRLC,"Bobine et circuits RL, LC, RLC",16,17,94.1
+Physique-chimie,Sciences mathématiques,الموجات والحيود,Ondes et diffraction,13,17,76.5
+Physique-chimie,Sciences mathématiques,التحولات النووية والنشاط الإشعاعي,"Transformations nucléaires, radioactivité",12,17,70.6
+Physique-chimie,Sciences mathématiques,التذبذبات الميكانيكية (نواس، نابض),"Oscillations mécaniques (pendule, ressort)",11,17,64.7
+Physique-chimie,Sciences mathématiques,تضمين الوسع,Modulation d'amplitude,8,17,47.1
+Physique-chimie,Sciences mathématiques,العمود الكهربائي,Pile électrique,7,17,41.2
+Physique-chimie,Sciences mathématiques,الأسترة والحلمأة,"Esters : estérification, hydrolyse",6,17,35.3
+Physique-chimie,Sciences mathématiques,التحليل الكهربائي,Électrolyse,5,17,29.4
+Physique-chimie,Sciences mathématiques,الأقمار الاصطناعية وقوانين كيبلر,Satellites et lois de Kepler,3,17,17.6
+Physique-chimie,Sciences physiques,الوشيعة ودارات RL وLC وRLC,"Bobine et circuits RL, LC, RLC",20,20,100.0
+Physique-chimie,Sciences physiques,الأحماض والقواعد وpH والمعايرة,"Acides, bases, pH et dosage",20,20,100.0
+Physique-chimie,Sciences physiques,المكثف وثنائي القطب RC,Condensateur et dipôle RC,18,20,90.0
+Physique-chimie,Sciences physiques,الموجات والحيود,Ondes et diffraction,16,20,80.0
+Physique-chimie,Sciences physiques,التحولات النووية والنشاط الإشعاعي,"Transformations nucléaires, radioactivité",15,20,75.0
+Physique-chimie,Sciences physiques,التذبذبات الميكانيكية (نواس، نابض),"Oscillations mécaniques (pendule, ressort)",13,20,65.0
+Physique-chimie,Sciences physiques,تضمين الوسع,Modulation d'amplitude,10,20,50.0
+Physique-chimie,Sciences physiques,التحليل الكهربائي,Électrolyse,8,20,40.0
+Physique-chimie,Sciences physiques,العمود الكهربائي,Pile électrique,7,20,35.0
+Physique-chimie,Sciences physiques,الأسترة والحلمأة,"Esters : estérification, hydrolyse",4,20,20.0
+Physique-chimie,Sciences physiques,الأقمار الاصطناعية وقوانين كيبلر,Satellites et lois de Kepler,1,20,5.0
+Sciences de la vie et de la terre,SVT,استهلاك المادة العضوية وتدفق الطاقة,Consommation de la matière organique et énergie,20,20,100.0
+Sciences de la vie et de la terre,SVT,القوانين الإحصائية للوراثة (التزاوجات),Lois statistiques de l'hérédité (croisements),20,20,100.0
+Sciences de la vie et de la terre,SVT,الخبر الوراثي (ADN، البروتينات، الطفرات),"Information génétique (ADN, protéines, mutations)",19,20,95.0
+Sciences de la vie et de la terre,SVT,العضلة والتقلص العضلي,Muscle et contraction musculaire,17,20,85.0
+Sciences de la vie et de la terre,SVT,الوراثة البشرية والأمراض الوراثية,Génétique humaine et maladies génétiques,17,20,85.0
+Sciences de la vie et de la terre,SVT,علم المناعة,Immunologie,16,20,80.0
+Sciences de la vie et de la terre,SVT,وراثة الساكنة,Génétique des populations,15,20,75.0
+Sciences de la vie et de la terre,SVT,السلاسل الجبلية وتكتونية الصفائح,Chaînes de montagnes et tectonique des plaques,14,20,70.0
+Sciences de la vie et de la terre,Sciences mathématiques,القوانين الإحصائية للوراثة (التزاوجات),Lois statistiques de l'hérédité (croisements),19,19,100.0
+Sciences de la vie et de la terre,Sciences mathématiques,الوراثة البشرية والأمراض الوراثية,Génétique humaine et maladies génétiques,19,19,100.0
+Sciences de la vie et de la terre,Sciences mathématiques,القياس الإحيائي (التغير الكمي),Biométrie (variation quantitative),19,19,100.0
+Sciences de la vie et de la terre,Sciences mathématiques,الخبر الوراثي (ADN، البروتينات، الطفرات),"Information génétique (ADN, protéines, mutations)",12,19,63.2
+Sciences de la vie et de la terre,Sciences mathématiques,وراثة الساكنة,Génétique des populations,12,19,63.2
+Sciences de la vie et de la terre,Sciences physiques,استهلاك المادة العضوية وتدفق الطاقة,Consommation de la matière organique et énergie,21,21,100.0
+Sciences de la vie et de la terre,Sciences physiques,القوانين الإحصائية للوراثة (التزاوجات),Lois statistiques de l'hérédité (croisements),21,21,100.0
+Sciences de la vie et de la terre,Sciences physiques,الخبر الوراثي (ADN، البروتينات، الطفرات),"Information génétique (ADN, protéines, mutations)",19,21,90.5
+Sciences de la vie et de la terre,Sciences physiques,السلاسل الجبلية وتكتونية الصفائح,Chaînes de montagnes et tectonique des plaques,17,21,81.0
+Sciences de la vie et de la terre,Sciences physiques,النفايات والتلوث والبيئة,"Déchets, pollution et environnement",16,21,76.2
+Sciences de la vie et de la terre,Sciences physiques,العضلة والتقلص العضلي,Muscle et contraction musculaire,14,21,66.7
